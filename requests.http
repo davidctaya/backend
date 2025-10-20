@@ -1,0 +1,38 @@
+
+### 🔹 Login de usuario
+POST http://localhost:4000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "123456"
+}
+
+### 🔹 Registrar usuario (admin)
+POST http://localhost:4000/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "email": "admin@example.com",
+  "password": "123456",
+  "role": "admin"
+}
+### 🔹 Obtener todos los libros
+GET http://localhost:4000/api/books
+
+###
+
+### 🔹 Crear libro (solo admin)
+POST http://localhost:4000/api/books
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwidXNlcm5hbWUiOiJhZG1pbiIsImlhdCI6MTc2MDk2NjQwOCwiZXhwIjoxNzYwOTcwMDA4fQ.UuGCG4PjyBGbjcJ_8ihdfdPNY50pAh28QWrKWBwxzG4
+
+{
+  "title": "El Principito",
+  "author": "Antoine de Saint-Exupéry",
+  "price": 25.99,
+  "stock": 10,
+  "description": "Un clásico de la literatura infantil",
+  "imageUrl": "https://ejemplo.com/elprincipito.jpg"
+}
